@@ -24,6 +24,7 @@
     in {
       devShells.${system}.default = pkgs.mkShell {
         packages = [ rust pkgs.qemu ];
+        shellHook = ''export PATH="$HOME/.cargo/bin:$PATH"'';
       };
     };
 }
